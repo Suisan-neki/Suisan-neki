@@ -45,9 +45,9 @@
 
 <!-- QIITA:START -->
 <ul>
+<li><a href="https://qiita.com/Suisan-neki/items/3c37cffe4f404f7f7a0f">ぼっちハッカソンのすゝめ</a><br><sub>2026-12-16</sub></li>
 <li><a href="https://qiita.com/Suisan-neki/items/cafab8fd958a80ab10ee">Rust + Raspberry Piでネットワークの低レイヤを触る(+技育博vol.2の反省)</a><br><sub>2026-09-23</sub></li>
 <li><a href="https://qiita.com/Suisan-neki/items/a51ee3df39d8edcd18f7">無停止デプロイ（ゼロダウンタイムデプロイ）とDB互換性について考える</a><br><sub>2026-09-17</sub></li>
-<li><a href="https://qiita.com/Suisan-neki/items/dd8eeb97ba75f05b568f">STORES Tech Conf 2026 “World 2” に参加しました</a><br><sub>2026-09-10</sub></li>
 </ul>
 <!-- QIITA:END -->
 
