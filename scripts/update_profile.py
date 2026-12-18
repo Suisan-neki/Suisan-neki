@@ -16,8 +16,11 @@ def render_articles(items):
             raise ValueError("Unexpected article URL")
         title = html.escape(" ".join(item["title"].split()))
         date = html.escape(item["created_at"][:10])
-        rows.append(f'<li><a href="{html.escape(url, quote=True)}">{title}</a><br><sub>{date}</sub></li>')
-    return "<ul>\n" + "\n".join(rows[:3]) + "\n</ul>" if rows else '[Qiitaの記事一覧](https://qiita.com/Suisan-neki)'
+        rows.append(
+            f'<tr><td width="140"><sub>{date}</sub></td>'
+            f'<td><a href="{html.escape(url, quote=True)}">{title}</a></td></tr>'
+        )
+    return "<table>\n" + "\n".join(rows[:3]) + "\n</table>" if rows else '[Qiitaの記事一覧](https://qiita.com/Suisan-neki)'
 
 
 def main():
